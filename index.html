@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Día de la Mujer!</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Partículas de fondo para darle un toque mágico -->
+    <div id="particles-js"></div>
+
+    <!-- Paso 1: Pedir el nombre -->
+    <div class="container" id="step1">
+        <div class="card">
+            <h1>¡Hola! ✨</h1>
+            <p>Tengo un detalle muy especial para ti por este día...</p>
+            <div class="input-group">
+                <input type="text" id="nameInput" placeholder="¿Cuál es tu lindo nombre?" autocomplete="off">
+                <button id="startBtn">Descubrir sorpresa</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Paso 2: Mensaje personalizado -->
+    <div class="container hidden" id="step2">
+        <div class="card surprise-card">
+            <h1 class="title">¡Feliz Día, <span id="userNameDisplay">Mujer Extraordinaria</span>! 🌸</h1>
+            <p class="message">
+                Hoy celebramos tu fuerza, tu luz y tu inmensa valentía.<br><br>
+                Eres inspiración pura, capaz de transformar todo tu entorno con tu sola presencia y dedicación. Que
+                nunca falten motivos para sonreír en tu vida.<br><br>
+                Que tus sueños sigan volando tan alto como mereces y que siempre recuerdes lo maravillosamente increíble
+                que eres.<br><br>
+                <strong>¡Disfruta mucho tu día! Te lo mereces. 💜</strong><br><br>
+                <span style="font-size: 1.1rem; color: var(--primary-color);">Con mucho cariño,<br><strong>Tugor -
+                        Daniel</strong></span>
+            </p>
+            <button id="shareBtn">Compartir con otra mujer increíble</button>
+        </div>
+    </div>
+
+    <!-- Librería externa para efecto de partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
